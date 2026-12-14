@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RockMagazín.cz – Hudební novinky a reportáže</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f4f4f6;
+      color: #222222;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #18181b;
+      color: #ffffff;
+      padding: 18px 0;
+      border-bottom: 4px solid #B71C1C;
+    }
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+    }
+    .logo span {
+      color: #FFB300;
+    }
+    nav a {
+      color: #d4d4d8;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    /* Top Leaderboard Ad Slot (728x90) */
+    .ad-leaderboard-wrapper {
+      margin: 24px auto;
+      text-align: center;
+      overflow-x: auto;
+    }
+    .ad-label {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #71717a;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+    .ad-leaderboard-link {
+      display: inline-block;
+      line-height: 0;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+    .ad-leaderboard-link img {
+      width: 728px;
+      height: 90px;
+      display: block;
+    }
+
+    /* Main Content Layout */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 28px;
+      margin-bottom: 48px;
+    }
+    article {
+      background: #ffffff;
+      padding: 28px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    article h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #111111;
+    }
+    .meta {
+      font-size: 13px;
+      color: #71717a;
+      margin-bottom: 20px;
+    }
+    article p {
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+    article h2 {
+      font-size: 20px;
+      margin: 22px 0 10px;
+      color: #18181b;
+    }
+
+    /* Sidebar with HTML5 Medium Rectangle Ad (300x250) */
+    aside {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .widget {
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .widget h3 {
+      font-size: 16px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #f4f4f6;
+      padding-bottom: 8px;
+    }
+    .ad-sidebar-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .ad-sidebar-box iframe {
+      width: 300px;
+      height: 250px;
+      border: none;
+      display: block;
+      overflow: hidden;
+      border-radius: 4px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+    .news-list {
+      list-style: none;
+    }
+    .news-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid #f4f4f6;
+      font-size: 14px;
+    }
+    .news-list li:last-child {
+      border-bottom: none;
+    }
+    footer {
+      background-color: #18181b;
+      color: #a1a1aa;
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+    }
+    @media (max-width: 820px) {
+      .main-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <div class="logo">ROCK<span>MAGAZÍN</span>.CZ</div>
+      <nav>
+        <a href="#">Novinky</a>
+        <a href="#">Koncerty</a>
+        <a href="#">Recenze</a>
+        <a href="#">Rozhovory</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- VARIANTA A: Statický banner 728x90 vložený pomocí <a> a <img> -->
+    <div class="ad-leaderboard-wrapper">
+      <span class="ad-label">Reklama</span>
+      <a class="ad-leaderboard-link"
+         href="https://www.trisestry.cz/koncerty?utm_source=hudebni_magazin&utm_medium=display_banner&utm_campaign=open_air_tour_2026&utm_content=staticky_728x90"
+         target="_blank"
+         rel="noopener noreferrer">
+        <img src="assets/banner-728x90.png" alt="Tři sestry – Open Air Tour 2026, 15. 8. Ledárny Braník" width="728" height="90">
+      </a>
+    </div>
+
+    <div class="main-grid">
+      <article>
+        <h1>Letní festivalová sezóna 2026 vrcholí: Český punk rock táhne tisíce fanoušků</h1>
+        <div class="meta">Publikováno: 14. prosince 2026 | Autor: Redakce RockMagazín</div>
+        <p>
+          Koncertní pódia pod širým nebem zažívají v posledních letech obrovský boom. Fanoušci české klubové i festivalové scény stále častěji vyhledávají tradiční letní open-air akce, které spojují poctivou živou hudbu s neformální atmosférou.
+        </p>
+        <h2>Klasika, která nestárne</h2>
+        <p>
+          Mezi nejnavštěvovanější akce léta dlouhodobě patří vystoupení legendární pražské kapely Tři sestry, jejíž koncerty v areálu Ledáren Braník se staly pevným bodem letního kulturního kalendáře. Návštěvníci oceňují nejen průřez celou tvorbou od devadesátých let po současnost, ale i energickou pódiovou show.
+        </p>
+        <p>
+          Pořadatelé doporučují zajistit si vstupenky v předprodeji s dostatečným předstihem, protože kapacity venkovních areálů bývají v hlavní sezóně pravidelně vyprodané.
+        </p>
+      </article>
+
+      <aside>
+        <!-- VARIANTA B: Animovaný HTML5 banner 300x250 vložený pomocí <iframe> -->
+        <div class="widget ad-sidebar-box">
+          <span class="ad-label">Reklama</span>
+          <iframe src="banner-300x250.html" width="300" height="250" title="Tři sestry – HTML5 reklamní banner" scrolling="no"></iframe>
+        </div>
+
+        <div class="widget">
+          <h3>Nejčtenější články</h3>
+          <ul class="news-list">
+            <li>Přehled největších letních rockových festivalů 2026</li>
+            <li>Jak se připravit na celodenní open-air koncert</li>
+            <li>Rozhovor se zvukaři českých kapel o zvučení pod širým nebem</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 RockMagazín.cz – Ukázková webová stránka pro školní projekt MKT 1 (Tvorba reklamních bannerů)
+  </footer>
+
+</body>
+</html>

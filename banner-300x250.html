@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tři sestry – HTML5 Banner 300x250</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      width: 300px;
+      height: 250px;
+      overflow: hidden;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #141414;
+      color: #ffffff;
+    }
+    .banner {
+      position: relative;
+      width: 300px;
+      height: 250px;
+      background: radial-gradient(circle at 80% 20%, #2b0909 0%, #141414 70%);
+      border: 2px solid #333333;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 16px;
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+    }
+    .top-stripe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 6px;
+      background: linear-gradient(90deg, #B71C1C 0%, #FFB300 100%);
+    }
+    .badge {
+      display: inline-block;
+      background-color: #B71C1C;
+      color: #FFB300;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      padding: 4px 8px;
+      border-radius: 3px;
+      width: fit-content;
+      animation: slideDown 0.6s ease-out forwards;
+    }
+    .brand {
+      font-size: 32px;
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.5px;
+      text-transform: uppercase;
+      margin-top: 6px;
+      animation: fadeInScale 0.7s ease-out forwards;
+    }
+    .brand span {
+      color: #FFB300;
+    }
+    .headline {
+      font-size: 16px;
+      font-weight: 700;
+      color: #f5f5f5;
+      margin-top: 4px;
+    }
+    .details {
+      font-size: 13px;
+      color: #cccccc;
+      line-height: 1.4;
+      border-left: 3px solid #B71C1C;
+      padding-left: 8px;
+      margin: 8px 0;
+    }
+    .cta-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background-color: #FFB300;
+      color: #111111;
+      font-size: 14px;
+      font-weight: 900;
+      padding: 10px 12px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 12px rgba(255, 179, 0, 0.35);
+      animation: pulseCta 1.8s infinite ease-in-out;
+      transition: background-color 0.2s;
+    }
+    .banner:hover .cta-btn {
+      background-color: #ffc433;
+    }
+
+    @keyframes pulseCta {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+    @keyframes fadeInScale {
+      0% { opacity: 0; transform: scale(0.92); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes slideDown {
+      0% { opacity: 0; transform: translateY(-10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <a class="banner" href="https://www.trisestry.cz/koncerty?utm_source=hudebni_magazin&utm_medium=display_banner&utm_campaign=open_air_tour_2026&utm_content=html5_300x250" target="_blank" rel="noopener noreferrer">
+    <div class="top-stripe"></div>
+    <div>
+      <div class="badge">PUNK ROCK LEGENDA</div>
+      <div class="brand">TŘI <span>SESTRY</span></div>
+      <div class="headline">OPEN AIR TOUR 2026</div>
+    </div>
+    <div class="details">
+      <strong>15. 8. 2026 od 19:00</strong><br>
+      Ledárny Braník, Praha
+    </div>
+    <div class="cta-btn">Koupit lístky →</div>
+  </a>
+</body>
+</html>
